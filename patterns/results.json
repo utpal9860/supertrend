@@ -1,0 +1,38 @@
+[
+  {
+    "symbol": "AAPL",
+    "patterns_found": [
+      {
+        "pattern": "double_bottom",
+        "confidence": 1.0,
+        "info": {
+          "pattern_type": "Double Bottom",
+          "confidence": 1.0,
+          "formation_start": "2025-05-07",
+          "formation_end": "2025-05-23",
+          "first_trough": {
+            "index": "79",
+            "price": 192.99690991055434,
+            "date": "2025-05-07"
+          },
+          "peak": {
+            "index": "83",
+            "price": 212.92999267578125,
+            "date": "2025-05-13"
+          },
+          "second_trough": {
+            "index": "91",
+            "price": 193.4600067138672,
+            "date": "2025-05-23"
+          },
+          "signal": "Bullish",
+          "description": "Potential reversal pattern - consider buying or going long",
+          "formation_period_days": 16
+        }
+      }
+    ],
+    "data_points": 124,
+    "scan_time": "2025-07-13T01:29:18.330487",
+    "data_period": "2025-01-13 to 2025-07-11"
+  }
+]
